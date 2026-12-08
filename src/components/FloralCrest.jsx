@@ -1,11 +1,11 @@
-import React, { useMemo } from 'react';
+import React, { useId } from 'react';
 
 /**
  * Animated SVG botanical crest with gold filigree & optional couple monogram.
  * Paths have className="crest-draw" so GSAP timelines can animate strokeDashoffset.
  */
 export function FloralCrest({ monogram = 'A & A', size = 148, animateGlow = true }) {
-  const uid = useMemo(() => Math.random().toString(36).slice(2, 7), []);
+  const uid = useId().replace(/:/g, '');
 
   return (
     <div
@@ -21,14 +21,14 @@ export function FloralCrest({ monogram = 'A & A', size = 148, animateGlow = true
       >
         <defs>
           <linearGradient id={`goldGrad-${uid}`} x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stopColor="#F8E8B8" />
-            <stop offset="45%" stopColor="#D4AF37" />
-            <stop offset="100%" stopColor="#9C7A26" />
+            <stop offset="0%" stopColor="#FFF4E5" />
+            <stop offset="45%" stopColor="#E8C879" />
+            <stop offset="100%" stopColor="#C49A45" />
           </linearGradient>
           <radialGradient id={`haloGrad-${uid}`} cx="50%" cy="50%" r="50%">
-            <stop offset="0%" stopColor="rgba(232, 201, 122, 0.22)" />
-            <stop offset="70%" stopColor="rgba(17, 56, 42, 0.08)" />
-            <stop offset="100%" stopColor="rgba(4, 8, 6, 0)" />
+            <stop offset="0%" stopColor="rgba(232, 200, 121, 0.24)" />
+            <stop offset="65%" stopColor="rgba(139, 20, 37, 0.22)" />
+            <stop offset="100%" stopColor="rgba(24, 9, 13, 0)" />
           </radialGradient>
         </defs>
 

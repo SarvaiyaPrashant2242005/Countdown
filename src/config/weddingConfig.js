@@ -17,17 +17,17 @@
 export const weddingConfig = {
   couple: {
     groom: {
-      firstName: 'Aarav',
-      fullName: 'Aarav Malhotra',
+      firstName: 'Prashant',
+      fullName: 'Prashant Malhotra',
       parents: 'Son of Mrs. Meera & Mr. Vikram Malhotra',
     },
     bride: {
-      firstName: 'Ananya',
-      fullName: 'Ananya Deshmukh',
+      firstName: 'Harshita',
+      fullName: 'Harshita Deshmukh',
       parents: 'Daughter of Mrs. Kavita & Mr. Rajesh Deshmukh',
     },
-    monogram: 'A & A',
-    hashtag: '#AaravKiAnanya',
+    monogram: 'P & H',
+    hashtag: '#PrashantKiHarshita',
   },
 
   wedding: {
@@ -35,73 +35,76 @@ export const weddingConfig = {
      * Exact wedding date and time in Indian Standard Time (Asia/Kolkata, +05:30).
      * Format: YYYY-MM-DDTHH:mm:ss+05:30
      */
-    targetDateIST: '2027-02-14T19:30:00+05:30',
+    targetDateIST: '2027-12-09T19:30:00+05:30',
     timezone: 'Asia/Kolkata',
-    dateDisplay: '14 · February · 2027',
-    dateLong: 'Sunday, February 14, 2027',
+    dateDisplay: '09 · December · 2027',
+    dateLong: 'Thursday, December 9, 2027',
     timeDisplay: '7:30 PM IST onwards',
-    city: 'Udaipur, Rajasthan',
+    city: 'Rajkot, Gujarat',
   },
 
   venue: {
-    name: 'The Taj Lakefront Courtyard',
-    subName: 'Royal Heritage Palace & Botanical Lawns',
+    name: 'Shree Vataliya Prajapati Samaj Vadi',
+    subName: 'Mavdi Chowk, Rajkot',
     addressLines: [
-      'Badi Lake Road, Fateh Sagar Enclave',
-      'Udaipur, Rajasthan 313001, India',
+      'Shree Vataliya Prajapati Samaj Vadi,',
+      'Mavdi Chowk, Rajkot, Gujarat',
     ],
-    googleMapsUrl:
-      'https://www.google.com/maps/search/?api=1&query=Fateh+Sagar+Lake+Udaipur+Rajasthan+India',
-    dressCode: 'Black Tie · Emerald, Champagne Gold & Ivory',
+    googleMapsUrl: 'https://maps.app.goo.gl/JDafyZxXJy24MWsGA',
+    dressCode: 'Royal Heritage · Crimson, Champagne Gold & Ivory',
     hospitalityNote:
-      'Valet arrival from 6:30 PM · Warm heritage shawls provided under the stars',
+      'Family & guests welcome · Join us with your blessings for our sacred wedding ceremony',
   },
 
   events: [
+    /*
     {
       id: 'mehendi',
       title: 'Mehendi & Sunlit High Tea',
-      date: 'Saturday, Feb 13, 2027',
+      date: 'Wednesday, Dec 8, 2027',
       time: '12:30 PM – 4:30 PM IST',
-      location: 'The Jasmine Verandah',
+      location: 'Shree Vataliya Prajapati Samaj Vadi',
       description:
-        'Artisanal henna, live acoustic sitar, saffron mocktails, and sunlit laughter overlooking the lake.',
+        'Artisanal henna, live acoustic music, and joyful moments with family.',
       attire: 'Pastels & Botanical Silks',
       icon: 'sparkles',
     },
     {
       id: 'sangeet',
       title: 'Sangeet Under The Stars',
-      date: 'Saturday, Feb 13, 2027',
+      date: 'Wednesday, Dec 8, 2027',
       time: '7:30 PM – Midnight IST',
-      location: 'The Emerald Ballroom Terrace',
+      location: 'Shree Vataliya Prajapati Samaj Vadi',
       description:
-        'An evening of choreographed stories, candlelight dining, and dancing beneath a canopy of golden lights.',
+        'An evening of choreographed stories, dinner, and celebration.',
       attire: 'Midnight Glamour & Shimmer',
       icon: 'music',
     },
+    */
     {
       id: 'ceremony',
-      title: 'Sacred Varmala & Pheras',
-      date: 'Sunday, Feb 14, 2027',
-      time: '7:30 PM – 9:30 PM IST',
-      location: 'The Lakefront Lotus Mandap',
+      title: 'Sacred Wedding Ceremony',
+      date: 'Thursday, Dec 9, 2027',
+      time: '7:30 PM onwards IST',
+      location: 'Shree Vataliya Prajapati Samaj Vadi, Mavdi Chowk, Rajkot',
       description:
-        'Sacred vows illuminated by brass diyas, fragrant white jasmine, and reflections on tranquil waters.',
+        'Sacred vows, traditional rituals, and timeless blessings as we begin our forever together.',
       attire: 'Traditional Royal Heritage',
       icon: 'rings',
     },
+    /*
     {
       id: 'reception',
       title: 'The Grand Reception Gala',
-      date: 'Sunday, Feb 14, 2027',
+      date: 'Thursday, Dec 9, 2027',
       time: '9:30 PM onwards IST',
-      location: 'The Courtyard Pavilion',
+      location: 'Shree Vataliya Prajapati Samaj Vadi',
       description:
-        'Champagne toasts, gourmet candlelit banquet, and a celebration of our forever with family and friends.',
-      attire: 'Black Tie · Emerald & Gold',
+        'Dinner and a joyful celebration of our forever with family and friends.',
+      attire: 'Royal Crimson & Champagne Gold',
       icon: 'champagne',
     },
+    */
   ],
 
   music: {
@@ -120,7 +123,7 @@ export const weddingConfig = {
     {
       id: 'photo-1',
       src: '/images/couple/photo-1.jpg',
-      alt: 'Aarav and Ananya walking hand in hand through a candlelit heritage courtyard',
+      alt: 'Prashant and Harshita walking hand in hand through a candlelit heritage courtyard',
       caption: 'Candlelit Promenade',
       moment: 'Dusk at the Palace Courtyard',
       orientation: 'landscape',
@@ -129,43 +132,43 @@ export const weddingConfig = {
     {
       id: 'photo-2',
       src: '/images/couple/photo-2.jpg',
-      alt: 'Aarav and Ananya smiling warmly under golden garden string lights',
+      alt: 'Prashant and Harshita smiling warmly under golden garden string lights',
       caption: 'Golden Hour Whispers',
       moment: 'Evening Garden Portrait',
-      orientation: 'portrait',
-      objectPosition: 'center 20%',
+      orientation: 'landscape',
+      objectPosition: 'center 22%',
     },
     {
       id: 'photo-3',
       src: '/images/couple/photo-3.jpg',
-      alt: 'Aarav and Ananya dancing slowly on a dark marble terrace overlooking twilight city lights',
+      alt: 'Prashant and Harshita dancing slowly on a dark marble terrace overlooking twilight city lights',
       caption: 'Twilight Waltz',
       moment: 'Above the City Lights',
-      orientation: 'square',
+      orientation: 'landscape',
       objectPosition: 'center 22%',
     },
     {
       id: 'photo-4',
       src: '/images/couple/photo-4.jpg',
-      alt: 'Aarav and Ananya seated beside brass candelabras and white roses',
+      alt: 'Prashant and Harshita seated beside brass candelabras and white roses',
       caption: 'Velvet & Candlelight',
       moment: 'The Formal Engagement Soirée',
-      orientation: 'portrait',
-      objectPosition: 'center 18%',
+      orientation: 'square',
+      objectPosition: 'center 20%',
     },
     {
       id: 'photo-5',
-      src: '/images/couple/photo-5.jpg',
-      alt: 'Aarav and Ananya laughing together on a sunlit stone terrace',
+      src: '/images/couple/photo-5.jpeg',
+      alt: 'Prashant and Harshita laughing together on a sunlit stone terrace',
       caption: 'Sunlit Laughter',
       moment: 'Our Weekend Terrace Escape',
-      orientation: 'landscape',
-      objectPosition: 'center 22%',
+      orientation: 'portrait',
+      objectPosition: 'center 20%',
     },
     {
       id: 'photo-6',
-      src: '/images/couple/photo-6.jpg',
-      alt: 'Aarav holding Ananya hand under twinkling fairy lights and white jasmine',
+      src: '/images/couple/photo-6.png',
+      alt: 'Prashant holding Harshita hand under twinkling fairy lights and white jasmine',
       caption: 'The Yes Moment',
       moment: 'Beneath the Jasmine Canopy',
       orientation: 'portrait',
@@ -173,27 +176,27 @@ export const weddingConfig = {
     },
     {
       id: 'photo-7',
-      src: '/images/couple/photo-7.jpg',
-      alt: 'Aarav and Ananya sharing a quiet moment surrounded by golden sparklers',
+      src: '/images/couple/photo-7.jpeg',
+      alt: 'Prashant and Harshita sharing a quiet moment surrounded by golden sparklers',
       caption: 'Written in Sparklers',
       moment: 'Midnight Promise',
-      orientation: 'square',
-      objectPosition: 'center 22%',
+      orientation: 'portrait',
+      objectPosition: 'center 20%',
     },
     {
       id: 'photo-8',
-      src: '/images/couple/photo-8.jpg',
-      alt: 'Aarav and Ananya standing on sandstone steps lined with glowing lanterns',
+      src: '/images/couple/photo-8.jpeg',
+      alt: 'Prashant and Harshita standing on sandstone steps lined with glowing lanterns',
       caption: 'Pathway of Lanterns',
       moment: 'Royal Sandstone Steps',
-      orientation: 'landscape',
-      objectPosition: 'center 24%',
+      orientation: 'portrait',
+      objectPosition: 'center 20%',
     },
     {
       id: 'photo-9',
-      src: '/images/couple/photo-9.jpg',
-      alt: 'Aarav and Ananya in emerald velvet and ivory couture against dark stone',
-      caption: 'Emerald & Ivory',
+      src: '/images/couple/photo-9.jpeg',
+      alt: 'Prashant and Harshita in emerald velvet and ivory couture against dark stone',
+      caption: 'Royal Crimson & Ivory',
       moment: 'Timeless Studio Portrait',
       orientation: 'portrait',
       objectPosition: 'center 18%',
@@ -206,8 +209,8 @@ export const weddingConfig = {
       title: 'Our First Meeting',
       date: 'Autumn · October 2022',
       location: 'Mumbai Art District',
-      photo: '/images/couple/photo-5.jpg',
-      objectPosition: 'center 22%',
+      photo: '/images/couple/photo-5.jpeg',
+      objectPosition: 'center 20%',
       description:
         'What began as an unplanned conversation over rain-drenched espresso at an evening gallery opening turned into four hours where the rest of the room quietly faded away.',
       quote: '“Some souls recognize each other long before words catch up.”',
@@ -218,7 +221,7 @@ export const weddingConfig = {
       date: 'Winter · January 2023',
       location: 'Marine Drive & Colaba',
       photo: '/images/couple/photo-2.jpg',
-      objectPosition: 'center 20%',
+      objectPosition: 'center 22%',
       description:
         'Late-night coastal drives, shared playlists, and discovering that even ordinary Tuesdays felt like small celebrations whenever we were together.',
       quote: '“Every ordinary evening became a favorite chapter.”',
@@ -239,19 +242,19 @@ export const weddingConfig = {
       title: 'The Proposal',
       date: 'November 2025',
       location: 'Private Rooftop Terrace',
-      photo: '/images/couple/photo-6.jpg',
+      photo: '/images/couple/photo-6.png',
       objectPosition: 'center 20%',
       description:
-        'Beneath a canopy of hundreds of warm fairy lights and white jasmine, Aarav knelt with a timeless heirloom ring—and Ananya said yes before he finished asking.',
+        'Beneath a canopy of hundreds of warm fairy lights and white jasmine, Prashant knelt with a timeless heirloom ring—and Harshita said yes before he finished asking.',
       quote: '“In a sky full of lights, you were the only answer.”',
     },
     {
       id: 'forever-begins',
       title: 'Our Forever Begins',
-      date: 'February 14, 2027',
+      date: 'December 9, 2027',
       location: 'Udaipur, Rajasthan',
-      photo: '/images/couple/photo-8.jpg',
-      objectPosition: 'center 24%',
+      photo: '/images/couple/photo-8.jpeg',
+      objectPosition: 'center 20%',
       description:
         'Surrounded by the people who shaped our lives and filled our journey with grace, we step into forever as husband and wife.',
       quote: '“Two souls, one sacred promise, an eternity ahead.”',
@@ -261,9 +264,10 @@ export const weddingConfig = {
   copy: {
     opening: {
       preTitle: 'Together with their families',
+      tapPrompt: 'Tap bow to reveal our date',
+      tapButton: 'OPEN ROYAL INVITATION',
       saveTheDate: 'SAVE THE DATE',
       enterButton: 'ENTER OUR WEDDING WORLD',
-      musicOptIn: 'Play romantic soundtrack on entry',
     },
     countdown: {
       eyebrow: 'The Wedding Celebration',
@@ -282,10 +286,10 @@ export const weddingConfig = {
       heading: 'EVERY LOVE STORY IS BEAUTIFUL, BUT OURS IS OUR FAVORITE',
     },
     details: {
-      eyebrow: 'Celebration Itinerary',
+      eyebrow: 'Wedding Venue & Ceremony',
       heading: 'When & Where We Gather',
       subheading:
-        'Join us by the tranquil waters of Udaipur for two unforgettable days of music, traditions, and celebration.',
+        'Join us at Shree Vataliya Prajapati Samaj Vadi, Mavdi Chowk, Rajkot as we celebrate our sacred union.',
       viewLocationLabel: 'View Location',
     },
     final: {

@@ -1,23 +1,28 @@
 /* ==========================================================================
-   LUXURY WEDDING INVITATION — DESIGN TOKENS & GLOBAL STYLES
-   Palette: Deep Obsidian (#040806), Imperial Emerald (#081C15 / #0E3125),
-            Champagne Gold (#D4AF37 / #E8C97A / #F5E1A4), Warm Ivory (#FAF6EE)
+   ROYAL RED & GOLD WEDDING INVITATION — DESIGN TOKENS & GLOBAL STYLES
+   Palette:
+     - Deep Royal Red: #650D18
+     - Burgundy:       #8B1425
+     - Rich Gold:      #C49A45
+     - Champagne Gold: #E8C879
+     - Warm Ivory:     #FFF4E5
+     - Dark Background:#18090D
    ========================================================================== */
 
 :root {
-  --bg-obsidian: #040806;
-  --bg-emerald-deep: #071912;
-  --bg-emerald: #0b261c;
-  --bg-emerald-soft: #11382a;
+  --bg-dark: #18090d;
+  --bg-crimson-deep: #36070e;
+  --royal-red: #650d18;
+  --burgundy: #8b1425;
 
-  --gold-champagne: #e8c97a;
-  --gold-rich: #d4af37;
-  --gold-pale: #f5e1a4;
-  --gold-muted: #9c7e34;
+  --gold-rich: #c49a45;
+  --gold-champagne: #e8c879;
+  --gold-pale: #fae6b0;
+  --gold-muted: #98732c;
 
-  --ivory: #faf6ee;
-  --ivory-soft: #dfd5c3;
-  --ivory-muted: rgba(250, 246, 238, 0.68);
+  --ivory: #fff4e5;
+  --ivory-soft: #eddcc4;
+  --ivory-muted: rgba(255, 244, 229, 0.72);
 
   --font-display: 'Cinzel', Georgia, serif;
   --font-serif: 'Cormorant Garamond', Georgia, serif;
@@ -31,7 +36,7 @@
 }
 
 html {
-  background-color: var(--bg-obsidian);
+  background-color: var(--bg-dark);
   color: var(--ivory);
   font-family: var(--font-sans);
   scroll-behavior: smooth;
@@ -43,10 +48,10 @@ body {
   padding: 0;
   min-height: 100dvh;
   background:
-    radial-gradient(ellipse 80% 60% at 50% 0%, rgba(17, 56, 42, 0.42) 0%, transparent 65%),
-    radial-gradient(ellipse 65% 50% at 15% 40%, rgba(212, 175, 55, 0.06) 0%, transparent 60%),
-    radial-gradient(ellipse 65% 50% at 85% 75%, rgba(14, 49, 37, 0.35) 0%, transparent 60%),
-    var(--bg-obsidian);
+    radial-gradient(ellipse 85% 58% at 50% 0%, rgba(139, 20, 37, 0.48) 0%, transparent 65%),
+    radial-gradient(ellipse 65% 48% at 15% 40%, rgba(196, 154, 69, 0.08) 0%, transparent 60%),
+    radial-gradient(ellipse 70% 55% at 85% 75%, rgba(101, 13, 24, 0.45) 0%, transparent 62%),
+    var(--bg-dark);
   color: var(--ivory);
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
@@ -76,26 +81,26 @@ body {
 .text-gold-gradient {
   background: linear-gradient(
     135deg,
-    #f7e8b8 0%,
-    #e8c97a 28%,
-    #c59b27 55%,
-    #f5e1a4 80%,
-    #d4af37 100%
+    #fff3d1 0%,
+    #e8c879 30%,
+    #c49a45 58%,
+    #fae6b0 82%,
+    #c49a45 100%
   );
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
 }
 
-/* Animated shimmering gold text for special headings */
+/* Animated shimmering gold text for hero headings */
 .text-gold-shimmer {
   background: linear-gradient(
     110deg,
-    #b7902a 0%,
-    #e8c97a 25%,
-    #fff3cf 45%,
-    #e8c97a 65%,
-    #b7902a 100%
+    #b68a34 0%,
+    #e8c879 25%,
+    #fff7df 46%,
+    #e8c879 68%,
+    #b68a34 100%
   );
   background-size: 220% 100%;
   -webkit-background-clip: text;
@@ -114,36 +119,36 @@ body {
   }
 }
 
-/* Luxury glassmorphism surfaces */
+/* Royal Red & Gold Glassmorphism Surfaces */
 .luxury-glass {
   background: linear-gradient(
     145deg,
-    rgba(13, 42, 31, 0.56) 0%,
-    rgba(6, 15, 11, 0.78) 100%
+    rgba(101, 13, 24, 0.62) 0%,
+    rgba(30, 9, 14, 0.84) 100%
   );
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
-  border: 1px solid rgba(232, 201, 122, 0.24);
+  border: 1px solid rgba(232, 200, 121, 0.28);
   box-shadow:
-    0 24px 60px rgba(0, 0, 0, 0.55),
-    inset 0 1px 0 rgba(245, 225, 164, 0.16);
+    0 24px 60px rgba(10, 2, 4, 0.65),
+    inset 0 1px 0 rgba(255, 244, 229, 0.14);
 }
 
 .luxury-glass-dark {
   background: linear-gradient(
     160deg,
-    rgba(9, 28, 21, 0.72) 0%,
-    rgba(4, 9, 7, 0.88) 100%
+    rgba(68, 9, 17, 0.72) 0%,
+    rgba(24, 9, 13, 0.9) 100%
   );
   backdrop-filter: blur(22px);
   -webkit-backdrop-filter: blur(22px);
-  border: 1px solid rgba(232, 201, 122, 0.2);
+  border: 1px solid rgba(232, 200, 121, 0.24);
   box-shadow:
-    0 28px 70px rgba(0, 0, 0, 0.65),
-    inset 0 1px 0 rgba(245, 225, 164, 0.12);
+    0 28px 70px rgba(8, 2, 4, 0.7),
+    inset 0 1px 0 rgba(255, 244, 229, 0.1);
 }
 
-/* Glowing border sweep for countdown & highlight cards */
+/* Glowing gold border sweep */
 .glow-card-border {
   position: relative;
 }
@@ -156,16 +161,33 @@ body {
   padding: 1px;
   background: linear-gradient(
     135deg,
-    rgba(245, 225, 164, 0.55),
-    rgba(212, 175, 55, 0.12) 40%,
-    rgba(212, 175, 55, 0.12) 60%,
-    rgba(245, 225, 164, 0.45)
+    rgba(232, 200, 121, 0.65),
+    rgba(196, 154, 69, 0.14) 40%,
+    rgba(196, 154, 69, 0.14) 60%,
+    rgba(232, 200, 121, 0.52)
   );
   -webkit-mask:
     linear-gradient(#fff 0 0) content-box,
     linear-gradient(#fff 0 0);
   -webkit-mask-composite: xor;
   mask-composite: exclude;
+  pointer-events: none;
+}
+
+/* Subtle royal damask/mandala lattice texture */
+.royal-pattern-overlay {
+  background-image: radial-gradient(
+      circle at center,
+      rgba(232, 200, 121, 0.06) 1px,
+      transparent 1px
+    ),
+    radial-gradient(
+      circle at center,
+      rgba(139, 20, 37, 0.08) 1px,
+      transparent 1px
+    );
+  background-size: 36px 36px;
+  background-position: 0 0, 18px 18px;
   pointer-events: none;
 }
 
@@ -181,27 +203,27 @@ body {
   background: linear-gradient(
     90deg,
     transparent 0%,
-    rgba(232, 201, 122, 0.55) 50%,
+    rgba(232, 200, 121, 0.65) 50%,
     transparent 100%
   );
 }
 
-/* Custom subtle luxury scrollbar */
+/* Custom royal red & gold scrollbar */
 ::-webkit-scrollbar {
   width: 8px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #040806;
+  background: #18090d;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: linear-gradient(180deg, rgba(212, 175, 55, 0.45), rgba(17, 56, 42, 0.8));
+  background: linear-gradient(180deg, rgba(232, 200, 121, 0.55), rgba(139, 20, 37, 0.9));
   border-radius: 999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(232, 201, 122, 0.72);
+  background: rgba(232, 200, 121, 0.85);
 }
 
 /* Skeleton shimmer for lazy-loaded gallery images */
@@ -217,17 +239,17 @@ body {
 .image-skeleton {
   background: linear-gradient(
     90deg,
-    rgba(11, 38, 28, 0.5) 25%,
-    rgba(232, 201, 122, 0.14) 50%,
-    rgba(11, 38, 28, 0.5) 75%
+    rgba(101, 13, 24, 0.45) 25%,
+    rgba(232, 200, 121, 0.16) 50%,
+    rgba(101, 13, 24, 0.45) 75%
   );
   background-size: 200% 100%;
   animation: skeletonPulse 1.8s infinite linear;
 }
 
-/* 3D perspective utility */
+/* 3D perspective utilities */
 .perspective-1000 {
-  perspective: 1000px;
+  perspective: 1100px;
 }
 
 .preserve-3d {

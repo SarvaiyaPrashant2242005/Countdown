@@ -35,9 +35,9 @@ function GoldenDustField({ count = 240, spread = 14 }) {
   const { positions, colors } = useMemo(() => {
     const pos = new Float32Array(count * 3);
     const col = new Float32Array(count * 3);
-    const c1 = new THREE.Color('#F5E1A4');
-    const c2 = new THREE.Color('#D4AF37');
-    const c3 = new THREE.Color('#57B88F');
+    const c1 = new THREE.Color('#FFF4E5');
+    const c2 = new THREE.Color('#E8C879');
+    const c3 = new THREE.Color('#C49A45');
 
     for (let i = 0; i < count; i++) {
       const i3 = i * 3;
@@ -122,25 +122,25 @@ function IntertwinedHalos() {
         <mesh ref={outerRingRef}>
           <torusGeometry args={[2.65, 0.014, 16, 120]} />
           <meshStandardMaterial
-            color="#E8C97A"
-            metalness={0.85}
-            roughness={0.22}
-            emissive="#8F6B1A"
-            emissiveIntensity={0.45}
+            color="#E8C879"
+            metalness={0.88}
+            roughness={0.2}
+            emissive="#C49A45"
+            emissiveIntensity={0.48}
             transparent
-            opacity={0.55}
+            opacity={0.58}
           />
         </mesh>
         <mesh ref={innerRingRef}>
           <torusGeometry args={[2.18, 0.01, 16, 120]} />
           <meshStandardMaterial
-            color="#F5E1A4"
+            color="#FFF4E5"
             metalness={0.9}
             roughness={0.18}
-            emissive="#A67C22"
-            emissiveIntensity={0.35}
+            emissive="#8B1425"
+            emissiveIntensity={0.45}
             transparent
-            opacity={0.4}
+            opacity={0.44}
           />
         </mesh>
       </group>
@@ -176,19 +176,19 @@ export function LuxuryScene3D({ variant = 'opening', className = '' }) {
           dpr={[1, 1.75]}
           gl={{ alpha: true, antialias: true, powerPreference: 'high-performance' }}
         >
-          <ambientLight intensity={0.45} />
-          <pointLight position={[4, 4, 4]} intensity={1.8} color="#F5E1A4" />
-          <pointLight position={[-4, -3, 2]} intensity={1.1} color="#28805B" />
+          <ambientLight intensity={0.48} />
+          <pointLight position={[4, 4, 4]} intensity={1.85} color="#E8C879" />
+          <pointLight position={[-4, -3, 2]} intensity={1.3} color="#8B1425" />
 
           <ParallaxRig />
           <GoldenDustField count={particleCount} />
           <Sparkles
-            count={variant === 'opening' ? 75 : 48}
+            count={variant === 'opening' ? 80 : 52}
             scale={[11, 7, 5]}
-            size={2.2}
-            speed={0.32}
-            opacity={0.62}
-            color="#F5E1A4"
+            size={2.3}
+            speed={0.3}
+            opacity={0.68}
+            color="#E8C879"
           />
           {showHalos && <IntertwinedHalos />}
         </Canvas>
