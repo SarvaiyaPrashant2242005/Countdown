@@ -1,0 +1,245 @@
+/* ==========================================================================
+   LUXURY WEDDING INVITATION — DESIGN TOKENS & GLOBAL STYLES
+   Palette: Deep Obsidian (#040806), Imperial Emerald (#081C15 / #0E3125),
+            Champagne Gold (#D4AF37 / #E8C97A / #F5E1A4), Warm Ivory (#FAF6EE)
+   ========================================================================== */
+
+:root {
+  --bg-obsidian: #040806;
+  --bg-emerald-deep: #071912;
+  --bg-emerald: #0b261c;
+  --bg-emerald-soft: #11382a;
+
+  --gold-champagne: #e8c97a;
+  --gold-rich: #d4af37;
+  --gold-pale: #f5e1a4;
+  --gold-muted: #9c7e34;
+
+  --ivory: #faf6ee;
+  --ivory-soft: #dfd5c3;
+  --ivory-muted: rgba(250, 246, 238, 0.68);
+
+  --font-display: 'Cinzel', Georgia, serif;
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background-color: var(--bg-obsidian);
+  color: var(--ivory);
+  font-family: var(--font-sans);
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100dvh;
+  background:
+    radial-gradient(ellipse 80% 60% at 50% 0%, rgba(17, 56, 42, 0.42) 0%, transparent 65%),
+    radial-gradient(ellipse 65% 50% at 15% 40%, rgba(212, 175, 55, 0.06) 0%, transparent 60%),
+    radial-gradient(ellipse 65% 50% at 85% 75%, rgba(14, 49, 37, 0.35) 0%, transparent 60%),
+    var(--bg-obsidian);
+  color: var(--ivory);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  width: 100%;
+  min-height: 100dvh;
+  position: relative;
+}
+
+/* Typography helpers */
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-serif-editorial {
+  font-family: var(--font-serif);
+}
+
+.font-sans-modern {
+  font-family: var(--font-sans);
+}
+
+/* Champagne gold gradient text */
+.text-gold-gradient {
+  background: linear-gradient(
+    135deg,
+    #f7e8b8 0%,
+    #e8c97a 28%,
+    #c59b27 55%,
+    #f5e1a4 80%,
+    #d4af37 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Animated shimmering gold text for special headings */
+.text-gold-shimmer {
+  background: linear-gradient(
+    110deg,
+    #b7902a 0%,
+    #e8c97a 25%,
+    #fff3cf 45%,
+    #e8c97a 65%,
+    #b7902a 100%
+  );
+  background-size: 220% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: goldShimmer 6s ease-in-out infinite;
+}
+
+@keyframes goldShimmer {
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+/* Luxury glassmorphism surfaces */
+.luxury-glass {
+  background: linear-gradient(
+    145deg,
+    rgba(13, 42, 31, 0.56) 0%,
+    rgba(6, 15, 11, 0.78) 100%
+  );
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(232, 201, 122, 0.24);
+  box-shadow:
+    0 24px 60px rgba(0, 0, 0, 0.55),
+    inset 0 1px 0 rgba(245, 225, 164, 0.16);
+}
+
+.luxury-glass-dark {
+  background: linear-gradient(
+    160deg,
+    rgba(9, 28, 21, 0.72) 0%,
+    rgba(4, 9, 7, 0.88) 100%
+  );
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  border: 1px solid rgba(232, 201, 122, 0.2);
+  box-shadow:
+    0 28px 70px rgba(0, 0, 0, 0.65),
+    inset 0 1px 0 rgba(245, 225, 164, 0.12);
+}
+
+/* Glowing border sweep for countdown & highlight cards */
+.glow-card-border {
+  position: relative;
+}
+
+.glow-card-border::before {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(
+    135deg,
+    rgba(245, 225, 164, 0.55),
+    rgba(212, 175, 55, 0.12) 40%,
+    rgba(212, 175, 55, 0.12) 60%,
+    rgba(245, 225, 164, 0.45)
+  );
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+/* Subtle film grain overlay */
+.film-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
+  pointer-events: none;
+}
+
+/* Ornamental divider line */
+.ornament-line {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(232, 201, 122, 0.55) 50%,
+    transparent 100%
+  );
+}
+
+/* Custom subtle luxury scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #040806;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, rgba(212, 175, 55, 0.45), rgba(17, 56, 42, 0.8));
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(232, 201, 122, 0.72);
+}
+
+/* Skeleton shimmer for lazy-loaded gallery images */
+@keyframes skeletonPulse {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.image-skeleton {
+  background: linear-gradient(
+    90deg,
+    rgba(11, 38, 28, 0.5) 25%,
+    rgba(232, 201, 122, 0.14) 50%,
+    rgba(11, 38, 28, 0.5) 75%
+  );
+  background-size: 200% 100%;
+  animation: skeletonPulse 1.8s infinite linear;
+}
+
+/* 3D perspective utility */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+/* Reduced motion accessibility */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .text-gold-shimmer {
+    animation: none;
+  }
+}
