@@ -256,6 +256,39 @@ export function SaveTheDate({
                           />
                         </motion.g>
                       </svg>
+
+                      {/* Animated Pointing Hand Tap Cue right on the Bow Knot */}
+                      {!isUntying && (
+                        <motion.div
+                          className="bow-tap-hand"
+                          animate={{
+                            x: [0, -4, 0],
+                            y: [0, -5, 0],
+                            scale: [1, 0.94, 1],
+                          }}
+                          transition={{
+                            duration: 1.45,
+                            repeat: Infinity,
+                            ease: 'easeInOut',
+                          }}
+                        >
+                          <span className="bow-tap-ripple" />
+                          <svg
+                            viewBox="0 0 64 64"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                            className="bow-tap-hand__svg"
+                          >
+                            <path
+                              d="M20 12 C20 9.5 23.5 8 25.5 10.2 L33.5 23.5 C34.8 22.4 37.2 22.8 38.4 24.8 C40 24.2 42.3 25 43.3 27 C45.2 26.8 47.4 28.4 48 31.2 L49.4 38.2 C50.6 44.2 47.6 50.8 41.5 53.6 C35.8 56.2 29 54.4 25.4 49.6 L15.8 36.8 C14.2 34.6 15.2 31.5 17.8 31 C19.5 30.6 21.2 31.5 22.4 33 L24.5 35.6 L19.8 14.5 C19.6 13.6 19.7 12.7 20 12 Z"
+                              fill="#FFF4E5"
+                              stroke="#18090D"
+                              strokeWidth="3.2"
+                              strokeLinejoin="round"
+                            />
+                          </svg>
+                        </motion.div>
+                      )}
                     </div>
 
                     <motion.div
